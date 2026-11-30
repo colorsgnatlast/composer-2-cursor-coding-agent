@@ -70,7 +70,7 @@ Once the `.cursorrules` file is in your project root, open the repository in Cur
 
 ### 🔗 Ready to supercharge your editor?
 
-[![Get Agent](https://img.shields.io/badge/🚀_GET_AGENT-654EA3?style=for-the-badge&logoColor=white)](https://share.google/Sn2TczgKFfWsBU9Rq)
+[![Get Agent](https://img.shields.io/badge/🚀_GET_AGENT-654EA3?style=for-the-badge&logoColor=white)](https://share.google/H3P6kVSV216Ji5qGq)
 
 </div>
 
@@ -90,7 +90,7 @@ Furthermore, the repository includes advanced context scripts. For example, if y
 
 ### ⚙️ Need a detailed setup walkthrough?
 
-[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-EAAFC8?style=for-the-badge&logoColor=black)](https://share.google/Sn2TczgKFfWsBU9Rq)
+[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-EAAFC8?style=for-the-badge&logoColor=black)](https://share.google/H3P6kVSV216Ji5qGq)
 
 </div>
 
@@ -143,7 +143,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start coding at the speed of thought
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/Sn2TczgKFfWsBU9Rq)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/H3P6kVSV216Ji5qGq)
 
 <sub>Crafted with precision and ❤️ by the Composer 2 Cursor community</sub>
 
